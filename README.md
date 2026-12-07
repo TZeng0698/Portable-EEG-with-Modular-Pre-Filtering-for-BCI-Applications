@@ -1,3 +1,4 @@
 # Portable-EEG-with-Modular-Pre-Filtering-for-BCI-Applications
-A Low-cost EEG BCI implementation with modular filtering card and ADS1298. The repo contains the PCB files and a guide to design your own
+A Low-cost EEG BCI implementation with modular filtering card and ADS1298. The repo contains the PCB files and a guide to design your own.
+Project contains an analog front end filtering circuit with a band pass in the range of 0.1Hz-159Hz with 50Hz Notch filter. An ADC(ADS1298) motherboard circuit with ESP32 and power regulators. Custom electrodes that uses pogo-pins(not the best, slightly uncomfortable) with active amplifier.
 ![Simplified BCI block diagram](BCI_Block_Diagram.png)
